@@ -1,0 +1,187 @@
+AccountOperations (interface)
+        ↑
+    BankAccount (abstract)
+        ↑
+SavingsAccount   CurrentAccount
+
+
+| Field         | Why                |
+| ------------- | ------------------ |
+| transactionId | Unique reference   |
+| accountNumber | Which account      |
+| type          | Deposit / Withdraw |
+| amount        | How much           |
+| dateTime      | When               |
+
+
+javac MainApp.java
+java MainApp
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 1
+Enter name: 
+Shivang
+Enter initial Balance: 
+100000
+Savings account created successfully.
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 2
+Enter name: 
+Nitin
+Enter initial Balance: 
+200000
+Current account created successfully.
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 3
+Enter AccountNumber: 
+1001
+Enter Deposit Amount: 
+5000
+Deposit successfull. new balance :105000.0
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 3
+Enter AccountNumber: 
+1001
+Enter Deposit Amount: 
+6000
+Deposit successfull. new balance :111000.0
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 4
+Enter AccountNumber: 
+1001
+Enter Withdraw Amount: 
+500
+Withdraw successfull. Remaining Balance : 110500.0
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 3
+Enter AccountNumber: 
+1002
+Enter Deposit Amount: 
+6000
+Deposit successfull. new balance :206000.0
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 3
+Enter AccountNumber: 
+1002
+Enter Deposit Amount: 
+10000
+Deposit successfull. new balance :216000.0
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 4
+Enter AccountNumber: 
+1002
+Enter Withdraw Amount: 
+500
+Withdraw successfull. Remaining Balance : 215500.0
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 4
+Enter AccountNumber: 
+1002
+Enter Withdraw Amount: 
+1100
+Withdraw successfull. Remaining Balance : 214400.0
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 5
+Enter AccountNumber: 
+1001
+==== Transaction Start ====
+Transaction{id=1, Account=1001, type=DEPOSIT, amount=5000.0, dateTime=2026-01-16T00:50:05.338014875}
+Transaction{id=2, Account=1001, type=DEPOSIT, amount=6000.0, dateTime=2026-01-16T00:50:14.558226715}
+Transaction{id=3, Account=1001, type=WITHDRAW, amount=500.0, dateTime=2026-01-16T00:50:25.385285903}
+==== Transaction End ====
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 5
+Enter AccountNumber: 
+1002
+==== Transaction Start ====
+Transaction{id=4, Account=1002, type=DEPOSIT, amount=6000.0, dateTime=2026-01-16T00:50:41.896156078}
+Transaction{id=5, Account=1002, type=DEPOSIT, amount=10000.0, dateTime=2026-01-16T00:50:55.132011054}
+Transaction{id=6, Account=1002, type=WITHDRAW, amount=500.0, dateTime=2026-01-16T00:51:02.827961752}
+Transaction{id=7, Account=1002, type=WITHDRAW, amount=1100.0, dateTime=2026-01-16T00:51:14.441346085}
+==== Transaction End ====
+
+===== MINI BANKING SYSTEM =====
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Get Transactions
+6. Exit
+Choose option: 6
+Thank you for using Mini Banking System
